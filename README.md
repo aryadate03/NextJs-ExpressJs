@@ -1,11 +1,9 @@
-# Expense Tracker Backend (No DB)
-- Express.js REST API
-- JWT auth
-- File-based storage in `data/*.json`
+# Expense Tracker Frontend (Next.js App Router)
+- Uses localStorage for JWT (demo only)
+- Configure API base via `NEXT_PUBLIC_API_BASE_URL` (default http://localhost:4000)
 
 ## Setup
 ```bash
-cp .env.example .env
 npm install
 npm run dev
 ```
